@@ -1,5 +1,5 @@
 The unit is one of the **Jetpack Compose** modules of this library, which can support all screen
-sizes in `sdp`, `ssp` or custom create with `@Dimen`.
+sizes in `sdp`, `ssp` or custom create with `@Dimen`. Also we can use rememberWindowSize() to know in which device we are (Compact, Medium, Expanded).
 
 # Setup
 
@@ -134,5 +134,21 @@ Column(
 }
 ```
 ![output](https://github.com/ghasemdev/affogato/blob/master/assets/with_@.png)
+
+### Use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded).
+
+EXAMPLE:
+```kotlin
+val window = rememberWindowSize()
+val text by remember(window) {
+    mutableStateOf(
+        when (window) {
+            WindowType.Compact -> "Compact"
+            WindowType.Medium -> "Medium"
+            WindowType.Expanded -> "Expanded"
+        }
+    )
+}
+```
 
 👈 back to [Getting Started](https://github.com/ghasemdev/affogato/wiki/Getting-Started)
