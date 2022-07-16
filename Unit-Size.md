@@ -1,5 +1,5 @@
 The unit is one of the **Jetpack Compose** modules of this library, which can support all screen
-sizes in `sdp`, `ssp` or custom create with `@Dimen`. Also we can use rememberWindowSize() to know in which device we are (Compact, Medium, Expanded).
+sizes in `sdp`, `ssp` or custom create with `@Dimen`. Also we can use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded).
 
 # Setup
 
