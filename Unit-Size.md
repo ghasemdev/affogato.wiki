@@ -142,7 +142,7 @@ EXAMPLE:
 val window = rememberWindowSize()
 val text by remember(window) {
     mutableStateOf(
-        when (window) {
+        when (window.width) {
             WindowType.Compact -> "Compact"
             WindowType.Medium -> "Medium"
             WindowType.Expanded -> "Expanded"
