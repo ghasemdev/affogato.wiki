@@ -1,10 +1,8 @@
 # Download
-<div align='center'>
-    <img src="https://cdn.spark.app/media/launchable/image/gradle_ddrgq7w_w720.png" alt="Gradle" width="800" height="400">
-</div>
-
 ### Gradle Setup
-If you're using of Gradle Groovy, add the following to your ```build.gradle``` file.
+
+Step 1. Add the JitPack repository to your `build.gradle` file
+
 ```
 allprojects {
     repositories {
@@ -12,25 +10,22 @@ allprojects {
         maven { url 'https://jitpack.io' }
     }
 }
+```
 
-dependencies {
-    implementation "com.github.jakode2020:kpy-core:$kpy_version"
-}
-```
-If you're using of Gradle Kotlin, you can add the following to your build.gradle.kts.
+Step 2. Add the dependency
+
 ```
 dependencies {
-    implementation("com.github.jakode2020:kpy-core:$kpy_version")
+    implementation 'com.github.ghasemdev.affogato:AFFOGATO_MODULE:AFFOGATO_VERSION'
 }
 ```
+
 ***
 
-<div align='center'>
-    <img src="http://naveenautomationlabs.com/wp-content/uploads/2020/05/Kak-ustanovit-Maven-na-Ubuntu-16.04.png" alt="Maven" width="800" height="400">
-</div>
-
 ### Maven Setup
-If you're using of Maven, add the following to your ```build.gradle``` file.
+
+Step 1. Add the JitPack repository to your `build.gradle` file
+
 ```
 <repositories>
     <repository>
@@ -39,15 +34,18 @@ If you're using of Maven, add the following to your ```build.gradle``` file.
     </repository>
 </repositories>
 ```
-Then add the dependency
+
+Step 2. Add the dependency
+
 ```
 <dependency>
-    <groupId>com.github.jakode2020</groupId>
-    <artifactId>kpy-core</artifactId>
-    <version>kpy_version</version>
+    <groupId>com.github.ghasemdev.affogato</groupId>
+    <artifactId>AFFOGATO_MODULE</artifactId>
+    <version>AFFOGATO_VERSION</version>
 </dependency>
 ```
-# Getting Started
 
+# Getting Started
+More on the [Unit](https://github.com/ghasemdev/affogato/wiki/Unit)
 
 Or... back to [Introduction](https://github.com/ghasemdev/affogato/wiki/Home)
