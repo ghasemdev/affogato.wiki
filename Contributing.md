@@ -11,6 +11,6 @@ If you want to help the project and don't know how, you could start with looking
 5. Submit Pull Request on review.
 # How to improve wiki pages
 Due to github wiki, the preferred way to contribute to wiki is to:
-1. Clone https://github.com/ghasemdev/kpy-core.wiki.git repository.
+1. Clone https://github.com/ghasemdev/affogato.wiki.git repository.
 2. Make changes and submit Pull Request.
 3. Changes will appear after PR review.
