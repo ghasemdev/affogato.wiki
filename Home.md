@@ -1,12 +1,9 @@
-<div align='center'>
-    <img src="https://github.com/jakode2020/kpy-core/blob/main/assest/kpy.png" alt="kpy logo" width="400" height="400">
-</div>
+![affogato](https://github.com/ghasemdev/affogato/blob/master/assets/affogato.png)
 
 
-## Welcome to the Kpy wiki! (Still Under Construction)
+## Welcome to the Affogato wiki! (Still Under Construction)
 
-Kpy is a Kotlin library that adds methods and structs for easy programming.
-some of those method added from other languages and some of is extension functions.
+Affogato is a multipurpose library for Jetpack Compose, Android and Kotlin.
 
 This wiki contains the following pages:
 
