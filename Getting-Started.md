@@ -80,4 +80,5 @@ dependencies {
 
 More on the [Unit](https://github.com/ghasemdev/affogato/wiki/Unit)
 
-Or... back to [Introduction](https://github.com/ghasemdev/affogato/wiki/Home)
+👈 back to [Introduction](https://github.com/ghasemdev/affogato/wiki/Home)
+👉 go to [Unit Size](https://github.com/ghasemdev/affogato/wiki/Unit-Size)
