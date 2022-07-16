@@ -72,7 +72,7 @@ As a first step, you must first create a variable using the following format:
 @Dimen(type = "dp|sp", values = ["screen_width(Int):value(Int)", ...])
 val variable_name = defualt_value.(dp|sp)
 ```
-Then build the project so that the codes are generated. The next step is, you need to add the `ProvideDimens` function to the `Theme.kt`, now you only need to use the `dimen` variable.
+Then build the project so that the [codes are generated](https://github.com/ghasemdev/affogato/blob/master/assets/DimenProvider.kt). The next step is, you need to add the `ProvideDimens` function to the `Theme.kt`, now you only need to use the `dimen` variable.
 ```Kotlin
 ...
 ProvideDimens {
@@ -134,6 +134,5 @@ Column(
 }
 ```
 ![output](https://github.com/ghasemdev/affogato/blob/master/assets/with_@.png)
-[Generated Code](https://github.com/ghasemdev/affogato/blob/master/assets/DimenProvider.kt)
 
 👈 back to [Getting Started](https://github.com/ghasemdev/affogato/wiki/Getting-Started)
