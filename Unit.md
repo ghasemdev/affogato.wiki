@@ -73,6 +73,17 @@ As a first step, you must first create a variable using the following format:
 val variable_name = defualt_value.(dp|sp)
 ```
 Then build the project so that the codes are generated. The next step is, you need to add the `ProvideDimens` function to the `Theme.kt`, now you only need to use the `dimen` variable.
+```Kotlin
+...
+ProvideDimens {
+    MaterialTheme(
+        colors = colors,
+        typography = Typography,
+        shapes = Shapes,
+        content = content
+    )
+}
+```
 
 EXAMPLE:
 ```Kotlin
