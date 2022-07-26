@@ -149,6 +149,9 @@ val text by remember(window) {
         }
     )
 }
+
+@Dimen(type = "dp", values = ["$COMPACT_WIDTH:70", "$MEDIUM_WIDTH:80", "$EXPANDED_WIDTH:100"])
+val icon = 80.dp
 ```
 
 👈 back to [Getting Started](https://github.com/ghasemdev/affogato/wiki/Getting-Started)
