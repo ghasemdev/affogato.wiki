@@ -166,7 +166,7 @@ val text by remember(window) {
 val icon = 80.dp
 ```
 
-## Another extension variable is `Configuration.isLandscape` to use for configuration.
+Another extension variable is `Configuration.isLandscape` to use for configuration.
 
 ## Posture
 
