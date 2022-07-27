@@ -167,6 +167,8 @@ Another extension variable is `Configuration.isLandscape` to use for configurati
 
 ## Posture
 
+![Posture](https://developer.android.com/static/images/guide/topics/large-screens/foldables/foldable_postures_flat_and_half_opened.png)
+
 > Fold state: `FLAT` and `HALF-OPENED` from [Google](https://medium.com/androiddevelopers/unbundling-the-windowmanager-fa060adb3ce9).
 
 Posture class represents device postures in the flexible display or a hinge between two physical display panels.
