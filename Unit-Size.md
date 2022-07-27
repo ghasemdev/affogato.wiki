@@ -33,7 +33,6 @@ dependencies {
 
 ## To use the default units, just use the extension values `.sdp` or `.ssp`.
 
-EXAMPLE:
 ```Kotlin
 Column(
     modifier = Modifier
@@ -87,7 +86,6 @@ ProvideDimens {
 }
 ```
 
-EXAMPLE:
 ```Kotlin
 @Dimen(type = "dp", values = ["320:70", "480:80", "600:180", "720:180"])
 val icon = 80.dp
@@ -139,7 +137,6 @@ Column(
 
 ## Use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded).
 
-EXAMPLE:
 ```kotlin
 // optional config 
 GlobalWindowSize.compactWidth = 480
