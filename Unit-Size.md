@@ -1,5 +1,7 @@
-The unit is one of the **Jetpack Compose** modules of this library, which can support all screen
-sizes in `sdp`, `ssp` or custom create with `@Dimen`. Also we can use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded).
+The unit is one of the **Jetpack Compose** modules of this library, which can support relative
+screen sizes in `sdp`, `ssp` and custom create with `@Dimen`. Also, we can
+use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded) or
+use `postureState` to build adaptive and responsive UIs in **Foldables**.
 
 # Setup
 
@@ -166,5 +168,63 @@ val icon = 80.dp
 
 ### Another extension variable is `Configuration.isLandscape` to use for configuration.
 
+### Posture
+
+![Posture](https://medium.com/androiddevelopers/unbundling-the-windowmanager-fa060adb3ce9)
+
+> Fold state: `FLAT` and `HALF-OPENED` from [Google](https://medium.com/androiddevelopers/unbundling-the-windowmanager-fa060adb3ce9).
+
+Posture class represents device postures in the flexible display or a hinge between two physical display panels.
+
+- **Posture.TableTop** - Device posture is in tabletop mode (half open with the hinge horizontal).
+- **Posture.Book** - Device posture is in book mode (half open with the hinge vertical).
+- **Posture.Normal** - Device posture is in normal mode.
+
+You can get a **State** of **Posture** to build adaptive and responsive UIs with the `postureState` extension on your **Activity** as following below:
+
+```kotlin
+val postureState: State<Posture> = postureState
+when (postureState.value) {
+    Posture.Normal -> // posture is Normal
+    is Posture.TableTop -> // posture is TableTop
+    is Posture.Book -> // posture is Book
+}
+```
+
+> **Note**: Make sure your project includes [Coroutines](https://developer.android.com/kotlin/coroutines) and `androidx.lifecycle:lifecycle-runtime-ktx:2.4.0` dependencies.
+
+### WindowLayoutInfo
+
+[WindowLayoutInfo](https://developer.android.com/reference/androidx/window/layout/WindowLayoutInfo) contains the list of [DisplayFeature](https://developer.android.com/reference/androidx/window/layout/DisplayFeature)-s
+located within the window. You can get the **State** of the `WindowLayoutInfo` as following below:
+
+```kotlin
+val windowLayoutInfoState: State<WindowLayoutInfo> = windowLayoutInfoState
+val foldingFeature = windowLayoutInfoState.value.displayFeatures.findFoldingFeature()
+val posture = foldingFeature?.toPosture()
+val isTableTopPosture = foldingFeature?.isTableTopPosture
+val isBookPosture = foldingFeature?.isBookPosture
+val isHalfOpened = foldingFeature?.isHalfOpened
+val isFlat = foldingFeature?.isFlat
+val isVertical = foldingFeature?.isVertical
+val isHorizontal = foldingFeature?.isHorizontal
+
+val isSeparating: Boolean = WindowLayoutInfo.isSeparating
+val occlusionType: FoldingFeature.OcclusionType = WindowLayoutInfo.occlusionType 
+val orientation: FoldingFeature.Orientation = WindowLayoutInfo.orientation
+val state: FoldingFeature.State = WindowLayoutInfo.state
+```
+
+## Hinge Size
+
+If your foldable device is separated by a hinge, you can get a hinge size with the extensions below:
+
+```kotlin
+val hingeDp: Dp = FoldingFeature.hingeDp
+val hingeDpSize: DpSize = FoldingFeature.hingeDpSize
+val hingeWidthDp: Dp = FoldingFeature.hingeWidthDp
+val hingeHeightDp: Dp = FoldingFeature.hingeHeightDp
+...
+```
 
 👈 back to [Getting Started](https://github.com/ghasemdev/affogato/wiki/Getting-Started)
