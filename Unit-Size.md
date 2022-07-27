@@ -139,6 +139,16 @@ Column(
 
 EXAMPLE:
 ```kotlin
+// optional config 
+GlobalWindowSize.compactWidth = 480
+// or
+GlobalWindowSize.Factory.fromWidth { screenWidth ->
+  screenWidth < 0 -> throw IllegalArgumentException("value cannot be negative")
+  screenWidth < 500 -> WindowType.Compact(width)
+  screenWidth < 700 -> WindowType.Medium(width)
+  else -> WindowType.Expanded(width)
+}
+
 val window = rememberWindowSize()
 val text by remember(window) {
     mutableStateOf(
@@ -153,5 +163,8 @@ val text by remember(window) {
 @Dimen(type = "dp", values = ["$COMPACT_WIDTH:70", "$MEDIUM_WIDTH:80", "$EXPANDED_WIDTH:100"])
 val icon = 80.dp
 ```
+
+### Another extension variable is `Configuration.isLandscape` to use for configuration.
+
 
 👈 back to [Getting Started](https://github.com/ghasemdev/affogato/wiki/Getting-Started)
