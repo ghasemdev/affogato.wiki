@@ -5,6 +5,6 @@
   * [Dimen Tag](https://github.com/ghasemdev/affogato/wiki/Unit-Size#dimen-tag)
   * [Window Size](https://github.com/ghasemdev/affogato/wiki/Unit-Size#window-size)
   * [Posture](https://github.com/ghasemdev/affogato/wiki/Unit-Size#posture)
-  * [WindowLayoutInfo](https://github.com/ghasemdev/affogato/wiki/Unit-Size#windowlayoutinfo)
+  * [Window Layout Info](https://github.com/ghasemdev/affogato/wiki/Unit-Size#windowlayoutinfo)
   * [Hinge Size](https://github.com/ghasemdev/affogato/wiki/Unit-Size#hinge-size)
 * [Contributing](https://github.com/ghasemdev/affogato/wiki/Contributing)
