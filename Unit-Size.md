@@ -170,8 +170,6 @@ val icon = 80.dp
 
 ### Posture
 
-![Posture](https://medium.com/androiddevelopers/unbundling-the-windowmanager-fa060adb3ce9)
-
 > Fold state: `FLAT` and `HALF-OPENED` from [Google](https://medium.com/androiddevelopers/unbundling-the-windowmanager-fa060adb3ce9).
 
 Posture class represents device postures in the flexible display or a hinge between two physical display panels.
