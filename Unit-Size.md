@@ -202,7 +202,9 @@ located within the window. You can get the **State** of the `WindowLayoutInfo` a
 
 ```kotlin
 val windowLayoutInfoState: State<WindowLayoutInfo> = windowLayoutInfoState
-val foldingFeature = windowLayoutInfoState.value.displayFeatures.findFoldingFeature()
+val windowLayoutInfo = windowLayoutInfoState.value
+
+val foldingFeature = windowLayoutInfo.displayFeatures.findFoldingFeature()
 val posture = foldingFeature?.toPosture()
 val isTableTopPosture = foldingFeature?.isTableTopPosture
 val isBookPosture = foldingFeature?.isBookPosture
@@ -211,10 +213,11 @@ val isFlat = foldingFeature?.isFlat
 val isVertical = foldingFeature?.isVertical
 val isHorizontal = foldingFeature?.isHorizontal
 
-val isSeparating: Boolean = WindowLayoutInfo.isSeparating
-val occlusionType: FoldingFeature.OcclusionType = WindowLayoutInfo.occlusionType 
-val orientation: FoldingFeature.Orientation = WindowLayoutInfo.orientation
-val state: FoldingFeature.State = WindowLayoutInfo.state
+
+val isSeparating: Boolean = windowLayoutInfo.isSeparating
+val occlusionType: FoldingFeature.OcclusionType = windowLayoutInfo.occlusionType 
+val orientation: FoldingFeature.Orientation = windowLayoutInfo.orientation
+val state: FoldingFeature.State = windowLayoutInfo.state
 ```
 
 ## Hinge Size
@@ -222,10 +225,10 @@ val state: FoldingFeature.State = WindowLayoutInfo.state
 If your foldable device is separated by a hinge, you can get a hinge size with the extensions below:
 
 ```kotlin
-val hingeDp: Dp = FoldingFeature.hingeDp
-val hingeDpSize: DpSize = FoldingFeature.hingeDpSize
-val hingeWidthDp: Dp = FoldingFeature.hingeWidthDp
-val hingeHeightDp: Dp = FoldingFeature.hingeHeightDp
+val hingeDp: Dp = foldingFeature.hingeDp
+val hingeDpSize: DpSize = foldingFeature.hingeDpSize
+val hingeWidthDp: Dp = foldingFeature.hingeWidthDp
+val hingeHeightDp: Dp = foldingFeature.hingeHeightDp
 ...
 ```
 
