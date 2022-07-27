@@ -31,7 +31,9 @@ dependencies {
 
 # Usage
 
-## To use the default units, just use the extension values `.sdp` or `.ssp`.
+## Scalable Dimention
+
+To use the default units, just use the extension values `.sdp` or `.ssp`.
 
 ```Kotlin
 Column(
@@ -67,7 +69,10 @@ Column(
 ```
 ![output](https://github.com/ghasemdev/affogato/blob/master/assets/with_sdp.png)
 
-## Also you can create custom dimension with `@Dimen` tag.
+## Dimen Tag
+
+Also you can create custom dimension with `@Dimen` tag.
+
 As a first step, you must first create a variable using the following format:
 ```Kotlin
 @Dimen(type = "dp|sp", values = ["screen_width(Int):value(Int)", ...])
@@ -135,7 +140,9 @@ Column(
 ```
 ![output](https://github.com/ghasemdev/affogato/blob/master/assets/with_@.png)
 
-## Use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded).
+## Window Size
+
+Use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded).
 
 ```kotlin
 // optional config 
