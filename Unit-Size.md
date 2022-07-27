@@ -71,9 +71,7 @@ Column(
 
 ## Dimen Tag
 
-Also you can create custom dimension with `@Dimen` tag.
-
-As a first step, you must first create a variable using the following format:
+Also you can create custom dimension with `@Dimen` tag. As a first step, you must first create a variable using the following format:
 ```Kotlin
 @Dimen(type = "dp|sp", values = ["screen_width(Int):value(Int)", ...])
 val variable_name = defualt_value.(dp|sp)
