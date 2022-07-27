@@ -31,7 +31,7 @@ dependencies {
 
 # Usage
 
-### To use the default units, just use the extension values `.sdp` or `.ssp`.
+## To use the default units, just use the extension values `.sdp` or `.ssp`.
 
 EXAMPLE:
 ```Kotlin
@@ -68,7 +68,7 @@ Column(
 ```
 ![output](https://github.com/ghasemdev/affogato/blob/master/assets/with_sdp.png)
 
-### Also you can create custom dimension with `@Dimen` tag.
+## Also you can create custom dimension with `@Dimen` tag.
 As a first step, you must first create a variable using the following format:
 ```Kotlin
 @Dimen(type = "dp|sp", values = ["screen_width(Int):value(Int)", ...])
@@ -137,7 +137,7 @@ Column(
 ```
 ![output](https://github.com/ghasemdev/affogato/blob/master/assets/with_@.png)
 
-### Use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded).
+## Use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded).
 
 EXAMPLE:
 ```kotlin
@@ -166,9 +166,9 @@ val text by remember(window) {
 val icon = 80.dp
 ```
 
-### Another extension variable is `Configuration.isLandscape` to use for configuration.
+## Another extension variable is `Configuration.isLandscape` to use for configuration.
 
-### Posture
+## Posture
 
 > Fold state: `FLAT` and `HALF-OPENED` from [Google](https://medium.com/androiddevelopers/unbundling-the-windowmanager-fa060adb3ce9).
 
@@ -191,7 +191,7 @@ when (postureState.value) {
 
 > **Note**: Make sure your project includes [Coroutines](https://developer.android.com/kotlin/coroutines) and `androidx.lifecycle:lifecycle-runtime-ktx:2.4.0` dependencies.
 
-### WindowLayoutInfo
+## WindowLayoutInfo
 
 [WindowLayoutInfo](https://developer.android.com/reference/androidx/window/layout/WindowLayoutInfo) contains the list of [DisplayFeature](https://developer.android.com/reference/androidx/window/layout/DisplayFeature)-s
 located within the window. You can get the **State** of the `WindowLayoutInfo` as following below:
