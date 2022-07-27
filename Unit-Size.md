@@ -140,6 +140,9 @@ Column(
 
 ## Window Size
 
+![width](https://developer.android.com/static/images/guide/topics/large-screens/window_size_classes_width.png)
+![height](https://developer.android.com/static/images/guide/topics/large-screens/window_size_classes_height.png)
+
 Use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded).
 
 ```kotlin
