@@ -33,7 +33,7 @@ dependencies {
 
 ## Scalable Dimention
 
-To use the default units, just use the extension values `.sdp` or `.ssp`.
+To use the default relative units, just use the extension values `.sdp` or `.ssp`.
 
 ```Kotlin
 Column(
@@ -71,7 +71,7 @@ Column(
 
 ## Dimen Tag
 
-Also you can create custom dimension with `@Dimen` tag. As a first step, you must first create a variable using the following format:
+You can create custom dimension with `@Dimen` tag. As a first step, you must first create a variable using the following format:
 ```Kotlin
 @Dimen(type = "dp|sp", values = ["screen_width(Int):value(Int)", ...])
 val variable_name = defualt_value.(dp|sp)
@@ -171,7 +171,7 @@ val text by remember(window) {
 val icon = 80.dp
 ```
 
-Another extension variable is `Configuration.isLandscape` to use for configuration.
+Another extension variable is `Configuration.isLandscape` to use for orientation configuration.
 
 ## Posture
 
