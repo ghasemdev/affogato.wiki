@@ -47,7 +47,7 @@ Step 2. Add the dependency
 
 # Getting Started
 
-## [Compose Unit Size](https://github.com/ghasemdev/affogato/wiki/Unit-Size)
+## Compose Unit Size
 
 The unit is one of the **Jetpack Compose** modules of this library, which can support relative
 screen sizes in `sdp`, `ssp` and custom create with `@Dimen`. Also, we can
@@ -80,7 +80,7 @@ dependencies {
 }
 ```
 
-More on the [Unit Size](https://github.com/ghasemdev/affogato/wiki/Unit-Size)
+More on the [Compose Unit Size](https://github.com/ghasemdev/affogato/wiki/Unit-Size)
 
 👈 back to [Introduction](https://github.com/ghasemdev/affogato/wiki/Home)
 
