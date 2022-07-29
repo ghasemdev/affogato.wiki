@@ -49,8 +49,10 @@ Step 2. Add the dependency
 
 ## Unit
 
-The unit is one of the **Jetpack Compose** modules of this library, which can support all screen
-sizes in `sdp`, `ssp` or custom create with `@Dimen`.
+The unit is one of the **Jetpack Compose** modules of this library, which can support relative
+screen sizes in `sdp`, `ssp` and custom create with `@Dimen`. Also, we can
+use `rememberWindowSize()` to know in which device we are (Compact, Medium, Expanded) or
+use `postureState` to build adaptive and responsive UIs in **Foldables**.
 
 ### Setup
 
