@@ -12,7 +12,7 @@
 
 <details>
   <summary>
-    <a href="https://github.com/ghasemdev/affogato/wiki/Core-Ktx">Core Ktx</a>
+    <a href="https://github.com/ghasemdev/affogato/wiki/Core-Ktx">Core-ktx</a>
   </summary>
 </details>
 
