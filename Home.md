@@ -9,6 +9,7 @@ This wiki contains the following pages:
 
 * [Introduction](https://github.com/ghasemdev/affogato/wiki/Home)
 * [Getting Started](https://github.com/ghasemdev/affogato/wiki/Getting-Started)
+* [Core-Ktx](https://github.com/ghasemdev/affogato/wiki/Core-Ktx)
 * [Unit Size](https://github.com/ghasemdev/affogato/wiki/Unit-Size)
 * [Contributing](https://github.com/ghasemdev/affogato/wiki/Contributing)
 
