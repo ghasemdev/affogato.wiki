@@ -12,6 +12,12 @@
 
 <details>
   <summary>
+    <a href="https://github.com/ghasemdev/affogato/wiki/Core-Ktx">Core Ktx</a>
+  </summary>
+</details>
+
+<details>
+  <summary>
     <a href="https://github.com/ghasemdev/affogato/wiki/Unit-Size">Unit Size</a>
   </summary>
   <ul>
