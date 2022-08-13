@@ -7,3 +7,7 @@ dependencies {
     implementation 'com.github.ghasemdev.affogato:affogato-core-ktx:AFFOGATO_VERSION'
 }
 ```
+
+👈 back to [Getting Started](https://github.com/ghasemdev/affogato/wiki/Getting-Started)
+
+👉 go to [Unit Size](https://github.com/ghasemdev/affogato/wiki/Unit-Size)
