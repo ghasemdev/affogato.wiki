@@ -235,4 +235,4 @@ val hingeHeightDp: Dp = foldingFeature.hingeHeightDp
 ...
 ```
 
-👈 back to [Getting Started](https://github.com/ghasemdev/affogato/wiki/Getting-Started)
+👈 back to [Core-ktx](https://github.com/ghasemdev/affogato/wiki/Core-Ktx)
