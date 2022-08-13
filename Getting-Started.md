@@ -84,4 +84,4 @@ More on the [Compose Unit Size](https://github.com/ghasemdev/affogato/wiki/Unit-
 
 👈 back to [Introduction](https://github.com/ghasemdev/affogato/wiki/Home)
 
-👉 go to [Unit Size](https://github.com/ghasemdev/affogato/wiki/Unit-Size)
+👉 go to [Core-ktx](https://github.com/ghasemdev/affogato/wiki/Core-Ktx)
